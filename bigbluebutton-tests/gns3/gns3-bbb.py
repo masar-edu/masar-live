@@ -79,6 +79,8 @@ import argparse
 
 import subprocess
 
+import utils.transport
+import utils.session
 SSH_AUTHORIZED_KEYS_FILES = ['~/.ssh/id_rsa.pub', "~/.ssh/authorized_keys"]
 
 # These are bootable images provided by Canonical, Inc, that have the cloud-init package
